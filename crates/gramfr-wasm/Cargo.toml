@@ -1,0 +1,15 @@
+[package]
+name = "gramfr-wasm"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+description = "WebAssembly adapter for the offline Gramfr checker"
+publish = false
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+gramfr-core = { path = "../gramfr-core" }
+serde_json.workspace = true
+wasm-bindgen = "=0.2.121"

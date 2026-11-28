@@ -1,0 +1,17 @@
+[package]
+name = "gramfr-cli"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+description = "Offline French grammar checker CLI"
+
+[[bin]]
+name = "gramfr"
+path = "src/main.rs"
+
+[dependencies]
+clap = { version = "4.6", features = ["derive"] }
+gramfr-core = { path = "../gramfr-core" }
+regex.workspace = true
+serde_json.workspace = true
+unicode-normalization = "0.1"
